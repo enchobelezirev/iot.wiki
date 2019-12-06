@@ -5,7 +5,8 @@ This section covers the steps how to run the server in Docker swarm.
 3. Execute the script: `./setup.sh [DIR]`
    *  [DIR] is optional argument that tells where the repository to be cloned on the local system. If not specified, the default value is ${HOME} environment variable
 
-# Combined step: 
+# Combined step:
+Go to your prefered directory and execute:
 `wget https://raw.githubusercontent.com/enchobelezirev/iot/master/setup.sh && chmod +x setup.sh && ./setup.sh [DIR]`
 
 
