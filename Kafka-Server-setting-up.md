@@ -3,7 +3,7 @@ This section covers the steps how to run the server in Docker swarm.
 1. Download the setup.sh script in a prefered directory `wget https://raw.githubusercontent.com/enchobelezirev/iot/master/setup.sh`
 2. Make script executable: `chmod +x <path-to-downloaded-setup.sh>`
 3. Execute the script: `./setup.sh [DIR]`
-3.1 [DIR] is optional argument that tells where the repository to be cloned on the local system. If not specified, the default value is ${HOME} environment variable
+   *  [DIR] is optional argument that tells where the repository to be cloned on the local system. If not specified, the default value is ${HOME} environment variable
 
 # Combined step: 
 `wget https://raw.githubusercontent.com/enchobelezirev/iot/master/setup.sh && chmod +x setup.sh && ./setup.sh [DIR]`
